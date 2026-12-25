@@ -53,7 +53,7 @@ namespace LLib
             _modifiers.Add(mod);
             MarkDirtyAndNotify();
         }
-
+        
         public bool RemoveModifier(Guid modifierId)
         {
             var index = _modifiers.FindIndex(m => m.Id == modifierId);

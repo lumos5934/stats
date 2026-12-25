@@ -23,6 +23,11 @@ namespace LLib
         {
         }
 
+        public override int GetHashCode()
+        {
+            return Id.GetHashCode();
+        }
+        
         public bool Equals(StatModifier other)
         {
             return Id.Equals(other.Id);
@@ -31,11 +36,6 @@ namespace LLib
         public override bool Equals(object obj)
         {
             return obj is StatModifier other && Equals(other);
-        }
-
-        public override int GetHashCode()
-        {
-            return Id.GetHashCode();
         }
     }
 }
